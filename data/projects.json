@@ -1,16 +1,40 @@
 {
   "projects": [
     {
+      "id": "linux-acpi-patch",
+      "title": {
+        "en": "Linux kernel patch: ACPI power fix for the Acer Aspire A515-53G",
+        "th": "แพตช์ Linux kernel: แก้บั๊กการจ่ายไฟ ACPI ของ Acer Aspire A515-53G"
+      },
+      "description": {
+        "en": "On Linux, the NVIDIA MX230 on my Acer Aspire A515-53G stopped working right after boot, while it worked on Windows. I went through the kernel logs and the firmware's ACPI tables and found that the firmware declares the GPU's power resource twice. One copy is never bound to a device, so Linux treats it as unused and turns it off, which cuts power to the GPU. Windows leaves unused power resources on, so it never hits the bug. I added a DMI quirk so the kernel skips turning off unused power resources on this model, then tested that the GPU and its runtime power management worked. I sent the 13-line patch to the kernel mailing list on 13 October 2026, and the next day ACPI maintainer Rafael J. Wysocki applied it as Linux 7.4 material.",
+        "th": "การ์ดจอแยก NVIDIA MX230 บนโน้ตบุ๊ก Acer Aspire A515-53G ใช้งานบน Linux ไม่ได้ตั้งแต่บูตเครื่อง ขณะที่บน Windows ทำงานปกติ เมื่อไล่ดู log ของ kernel และตาราง ACPI ของเฟิร์มแวร์ ฉันพบว่าเฟิร์มแวร์ประกาศตัวควบคุมไฟ (power resource) ของการ์ดจอซ้ำกันสองชุด ชุดหนึ่งจึงไม่ถูกผูกกับอุปกรณ์ใด Linux มองว่าเป็นตัวที่ไม่ได้ใช้และสั่งปิด ทำให้การ์ดจอถูกตัดไฟ ส่วน Windows ไม่ปิดตัวควบคุมที่ไม่ได้ใช้ ปัญหาจึงไม่เกิด ฉันแก้โดยเพิ่ม DMI quirk ให้ kernel ไม่ปิดตัวควบคุมไฟดังกล่าวบนเครื่องรุ่นนี้ แล้วทดสอบว่าการ์ดจอและระบบประหยัดพลังงานทำงานถูกต้อง จากนั้นส่ง patch ขนาด 13 บรรทัดผ่าน mailing list ของ Linux kernel เมื่อวันที่ 13 ตุลาคม 2569 และวันถัดมา Rafael J. Wysocki ผู้ดูแลระบบย่อย ACPI ได้ apply เพื่อรวมใน Linux 7.4"
+      },
+      "date": "2026-10",
+      "role": {
+        "en": "Sole author",
+        "th": "ผู้เขียนแพตช์คนเดียว"
+      },
+      "techStack": ["C", "Linux kernel", "ACPI", "Git (email patch workflow)"],
+      "links": {
+        "github": "",
+        "demo": "",
+        "report": ""
+      },
+      "category": "coding",
+      "image": ""
+    },
+    {
       "id": "untitled-illness",
       "title": {
         "en": "Untitled Illness",
         "th": "Untitled Illness"
       },
       "description": {
-        "en": "A Godot 4 visual novel about student mental health, told through several characters' perspectives. It aims to build empathy through quiet understanding and meaningful choices rather than win/lose gameplay. Built as my IS (independent study) project, with an accompanying research paper.",
-        "th": "เกมวิชวลโนเวลที่สร้างด้วย Godot 4 ในวิชาการศึกษาค้นคว้าด้วยตนเอง (IS) พร้อมรายงานวิจัยประกอบ เล่าเรื่องสุขภาพจิตของนักเรียนผ่านมุมมองของตัวละครหลายคน มุ่งสร้างความเข้าอกเข้าใจผ่านการทำความเข้าใจอย่างเงียบ ๆ และทางเลือกที่มีความหมาย แทนการเล่นแบบแพ้ชนะ"
+        "en": "A Godot 4 visual novel about student mental health, told through several characters' perspectives. It aims to build empathy through quiet understanding and meaningful choices rather than win/lose gameplay. As pressure builds, colours fade, text slows and choices disappear. It has small minigames inside the story, English and Thai you can switch mid-scene, screen reader support and full keyboard controls. Playable on the web (itch.io and Vercel) and exported for Android. Built as my IS (independent study) project, with an accompanying research paper.",
+        "th": "เกมวิชวลโนเวลที่สร้างด้วย Godot 4 ในวิชาการศึกษาค้นคว้าด้วยตนเอง (IS) พร้อมรายงานวิจัยประกอบ เล่าเรื่องสุขภาพจิตของนักเรียนผ่านมุมมองของตัวละครหลายคน มุ่งสร้างความเข้าอกเข้าใจผ่านการทำความเข้าใจอย่างเงียบ ๆ และทางเลือกที่มีความหมาย แทนการเล่นแบบแพ้ชนะ เมื่อตัวละครแบกความกดดันมากขึ้น สีจะจางลง ข้อความช้าลง และตัวเลือกหายไป มีมินิเกมสั้น ๆ แทรกในเรื่อง สลับภาษาไทย/อังกฤษได้ระหว่างฉาก รองรับโปรแกรมอ่านหน้าจอและการควบคุมด้วยคีย์บอร์ดทั้งหมด เล่นได้บนเว็บ (itch.io และ Vercel) และส่งออกเป็นแอป Android"
       },
-      "date": "",
+      "date": "2026-09",
       "role": {
         "en": "Systems developer, co-developed with a friend who wrote Kay and Elysia's story. Built the JSON-driven dialog manager, emotional weight system, choice locking, dialog rewind and layered audio.",
         "th": "ผู้พัฒนาฝั่งระบบ (ทำร่วมกับเพื่อนที่เขียนเนื้อเรื่องของ Kay และ Elysia) สร้างตัวจัดการบทสนทนาที่ขับเคลื่อนด้วย JSON ระบบน้ำหนักอารมณ์ การล็อกตัวเลือก การย้อนบทสนทนา และระบบเสียงแบบหลายชั้น"
@@ -25,6 +49,30 @@
       "image": ""
     },
     {
+      "id": "sentinelx",
+      "title": {
+        "en": "Project SentinelX",
+        "th": "Project SentinelX"
+      },
+      "description": {
+        "en": "Sentinel boxes wired to FANUC CNC machines (ROBODRILL, 31i-B controller) that read live machine data over FOCAS2 every 5 seconds and send uptime, part counts, cycle time, spindle load, alarms and working status to the cloud. Factories see it on a dashboard and through a read-only customer API. I prepared the Raspberry Pi 4B prototype images, set up about 7 units (B1–B7) and stress-tested them, including offline data-loss tests, Wi-Fi signal tests in the closed case and thermal tests. I also built a Next.js and TypeScript dashboard on the Customer API with real-time machine status, per-shift production summaries and a box health page. After testing, the production version moved to the Raspberry Pi CM4, and I flashed and assembled the demo units. NKE showed SentinelX at Metalex 2026, where I worked the booth as an exhibitor.",
+        "th": "ระบบติดตามเครื่องจักร CNC ด้วยกล่อง sentinel ที่ต่อกับเครื่อง FANUC (ROBODRILL คอนโทรลเลอร์ 31i-B) อ่านข้อมูลเครื่องจริงผ่าน FOCAS2 ทุก 5 วินาที ส่งเวลาทำงาน จำนวนชิ้นงาน รอบเวลา โหลดสปินเดิล อาลาร์ม และสถานะการทำงานขึ้นคลาวด์ โรงงานดูผ่านแดชบอร์ดและ Customer API แบบอ่านอย่างเดียว ฉันเตรียมอิมเมจของต้นแบบ Raspberry Pi 4B ติดตั้งประมาณ 7 กล่อง (B1–B7) และทดสอบภายใต้โหลดสูง ทั้งการทดสอบข้อมูลสูญหายเมื่อออฟไลน์ ความแรงสัญญาณ Wi-Fi เมื่อปิดเคส และความร้อน นอกจากนี้ยังสร้างแดชบอร์ดด้วย Next.js และ TypeScript ที่ดึงข้อมูลผ่าน Customer API มีหน้าสถานะเครื่องแบบเรียลไทม์ สรุปผลผลิตรายกะ และหน้าสุขภาพของกล่อง หลังผ่านการทดสอบ เวอร์ชันจริงเปลี่ยนไปใช้ Raspberry Pi CM4 และฉันรับผิดชอบแฟลชอิมเมจและประกอบเครื่องสาธิต บริษัทนำ SentinelX ไปจัดแสดงในงาน Metalex 2026 โดยฉันประจำบูธในฐานะผู้จัดแสดง"
+      },
+      "date": "2026-10",
+      "role": {
+        "en": "Trainee developer (main focus of my work at NKE)",
+        "th": "นักศึกษาฝึกงานฝ่ายพัฒนา (งานหลักที่ NKE)"
+      },
+      "techStack": ["Raspberry Pi 4B", "Raspberry Pi CM4", "FANUC FOCAS2", "Linux", "Next.js", "TypeScript"],
+      "links": {
+        "github": "",
+        "demo": "https://demo.nke-it.com",
+        "report": ""
+      },
+      "category": "internship",
+      "image": ""
+    },
+    {
       "id": "ttfui",
       "title": {
         "en": "TTFUI (visual story editor)",
@@ -34,7 +82,7 @@
         "en": "A browser-based flow-graph editor I built so my non-programmer teammate could write Untitled Illness dialogue without editing JSON by hand. Features cursor-locked zoom, flag-tracking connection lines, longest-path auto-layout, saving via the File System Access API, and URL-encoded sharing.",
         "th": "เครื่องมือแก้ไขผังเนื้อเรื่องบนเบราว์เซอร์ที่สร้างขึ้นเพื่อให้เพื่อนร่วมทีมที่ไม่ได้เขียนโปรแกรม เขียนบทสนทนาของ Untitled Illness ได้โดยไม่ต้องแก้ไฟล์ JSON เอง มีการซูมตามตำแหน่งเคอร์เซอร์ เส้นเชื่อมที่ติดตามเงื่อนไข (flag) การจัดเลย์เอาต์อัตโนมัติแบบ longest-path การบันทึกผ่าน File System Access API และการแชร์ผ่าน URL"
       },
-      "date": "",
+      "date": "2026-10",
       "role": {
         "en": "Sole developer",
         "th": "ผู้พัฒนาคนเดียว"
@@ -58,7 +106,7 @@
         "en": "A Python solver for fast-math number puzzles. It does a recursive brute-force search over +, -, ×, ÷ and powers, with square roots, factorials and sigma expansions, plus memoization and a 6-second timeout, and falls back to the closest result within ±5. I refactored it from one tangled solver/OCR/GUI file into a standalone CLI and a Flask web app with three modes.",
         "th": "โปรแกรม Python สำหรับแก้โจทย์เกมคิดเลขเร็ว รับชุดตัวเลขและเลขเป้าหมาย แล้วค้นหาสมการที่ใช้ตัวเลขทุกตัวให้ได้ผลตรงเป้า ด้วยการค้นหาแบบ brute-force เชิงเรียกซ้ำ ครอบคลุม +, -, ×, ÷, ยกกำลัง, รากที่สอง, แฟกทอเรียล และซิกมา มีการจำผลลัพธ์ (memoization) และจำกัดเวลา 6 วินาที หากไม่พบคำตอบตรงจะให้ผลที่ใกล้ที่สุดภายใน ±5 ปรับโครงสร้างจากไฟล์เดียวที่รวมตัวแก้โจทย์/OCR/GUI ไว้ด้วยกัน เป็น CLI แยกและเว็บแอป Flask ที่มีสามโหมด"
       },
-      "date": "",
+      "date": "2026-04",
       "role": {
         "en": "Sole developer",
         "th": "ผู้พัฒนาคนเดียว"
@@ -73,27 +121,27 @@
       "image": ""
     },
     {
-      "id": "sentinelx",
+      "id": "gyrolingo",
       "title": {
-        "en": "Project SentinelX",
-        "th": "Project SentinelX"
+        "en": "GyroLingo",
+        "th": "GyroLingo"
       },
       "description": {
-        "en": "Raspberry Pi 4B units mounted on CNC machines that send uptime, production rate and working status to the cloud, with an API for customers. I prepared the Pi images, set up about 7 units and stress-tested them.",
-        "th": "ระบบติดตามเครื่องจักร CNC ด้วย Raspberry Pi 4B ที่ติดตั้งบนเครื่องจักร ส่งข้อมูลเวลาทำงาน อัตราการผลิต และสถานะการทำงานขึ้นคลาวด์ พร้อม API สำหรับลูกค้า ฉันเตรียมอิมเมจของ Pi ติดตั้งประมาณ 7 เครื่อง และทดสอบภายใต้โหลดสูง (stress test)"
+        "en": "An iOS vocabulary game for students facing English exams with weak vocabulary who dislike reading. Players rotate an iPad to aim a radar at the correct meaning, and words are scheduled for review with the SM-2 spaced-repetition algorithm. Built by a team of five at the Young iOS Developer Program hackathon (Swift Coding Club TH with Chi Chang). It was my first finished app.",
+        "th": "เกมฝึกคำศัพท์บน iOS สำหรับนักเรียนที่ต้องสอบภาษาอังกฤษแต่คลังคำศัพท์น้อยและไม่ชอบอ่าน ผู้เล่นหมุน iPad เพื่อเล็งเรดาร์ไปที่ความหมายที่ถูกต้อง และระบบจัดรอบทบทวนคำศัพท์ด้วยอัลกอริทึม SM-2 (spaced repetition) พัฒนาโดยทีม 5 คนในแฮกกาธอนของ Young iOS Developer Program (Swift Coding Club TH ร่วมกับบริษัท Chi Chang) เป็นแอปแรกที่ฉันทำจนเสร็จ"
       },
       "date": "2026-10",
       "role": {
-        "en": "Trainee developer (main focus of my work at NKE)",
-        "th": "นักศึกษาฝึกงานฝ่ายพัฒนา (งานหลักที่ NKE)"
+        "en": "Came up with the app idea, designed the screens and helped write the pitch script (team of 5; most code was written with AI assistance)",
+        "th": "เสนอไอเดียแอป ออกแบบหน้าจอ และช่วยเขียนสคริปต์นำเสนอ (ทีม 5 คน โค้ดส่วนใหญ่เขียนโดยใช้ AI ช่วย)"
       },
-      "techStack": ["Raspberry Pi 4B"],
+      "techStack": ["Swift / SwiftUI", "SceneKit", "CoreMotion", "SM-2 algorithm"],
       "links": {
         "github": "",
-        "demo": "https://demo.nke-it.com",
+        "demo": "",
         "report": ""
       },
-      "category": "internship",
+      "category": "coding",
       "image": ""
     },
     {
@@ -108,10 +156,10 @@
       },
       "date": "2026-10",
       "role": {
-        "en": "",
-        "th": ""
+        "en": "Supporting developer; my friend led the AI work and I helped",
+        "th": "ผู้ช่วยพัฒนา (เพื่อนรับผิดชอบงาน AI เป็นหลัก ฉันช่วยในส่วนต่าง ๆ)"
       },
-      "techStack": ["Qwen (local LLM)"],
+      "techStack": ["Qwen (local LLM)", "Self-hosted on company server"],
       "links": {
         "github": "",
         "demo": "",
@@ -121,21 +169,45 @@
       "image": ""
     },
     {
-      "id": "gyrolingo",
+      "id": "lazyswap",
       "title": {
-        "en": "GyroLingo",
-        "th": "GyroLingo"
+        "en": "LazySwap (Minecraft mod)",
+        "th": "LazySwap (ม็อด Minecraft)"
       },
       "description": {
-        "en": "An iOS vocabulary game for students facing English exams with weak vocabulary who dislike reading. Players answer by tilting the phone (gyroscope), and words are reviewed with a spaced-repetition algorithm. Built for a hackathon in Chiang Mai.",
-        "th": "เกมฝึกคำศัพท์บน iOS สำหรับนักเรียนที่ต้องสอบภาษาอังกฤษแต่คลังคำศัพท์น้อยและไม่ชอบอ่าน ผู้เล่นตอบโดยการเอียงโทรศัพท์ (ไจโรสโคป) และทบทวนคำศัพท์ด้วยอัลกอริทึมการทบทวนแบบเว้นระยะ (spaced repetition) พัฒนาในงานแฮกกาธอนที่เชียงใหม่"
+        "en": "A client-side Fabric mod for Minecraft 26.3 that switches to another hotbar slot when you attack so the hit lands with that item, then switches back. Swaps follow rules you write, like \"1 -> 2,3\" to cycle targets each hit, set with in-game commands and a toggle key. Made for private practice worlds.",
+        "th": "ม็อดฝั่งไคลเอนต์ (Fabric) สำหรับ Minecraft 26.3 ที่สลับไปช่องฮอตบาร์อื่นตอนโจมตี เพื่อให้การโจมตีใช้ไอเทมช่องนั้น แล้วสลับกลับ การสลับทำตามกฎที่ผู้เล่นตั้งเอง เช่น \"1 -> 2,3\" เพื่อวนช่องทุกครั้งที่โจมตี ตั้งค่าผ่านคำสั่งในเกมและปุ่มเปิด/ปิด ทำไว้สำหรับฝึกในโลกส่วนตัว"
       },
-      "date": "2026",
+      "date": "2026-10",
       "role": {
-        "en": "Team member",
-        "th": "สมาชิกทีม"
+        "en": "Sole developer",
+        "th": "ผู้พัฒนาคนเดียว"
       },
-      "techStack": ["iOS", "Swift / SwiftUI"],
+      "techStack": ["Java", "Fabric", "Gradle"],
+      "links": {
+        "github": "https://github.com/candydaisy/lazyswap",
+        "demo": "",
+        "report": ""
+      },
+      "category": "coding",
+      "image": ""
+    },
+    {
+      "id": "liner-android",
+      "title": {
+        "en": "Liner for Android (port)",
+        "th": "Liner บน Android (พอร์ต)"
+      },
+      "description": {
+        "en": "An Android build of Liner, an open-source desktop music player with synced lyrics. I added the Android target with Capacitor, a phone layout, lock-screen media controls, the notification permission and release signing.",
+        "th": "พอร์ต Liner โปรแกรมเล่นเพลงโอเพนซอร์สบนเดสก์ท็อปที่มีเนื้อเพลงซิงก์ตามจังหวะ ให้ใช้บน Android โดยเพิ่ม build Android ด้วย Capacitor เลย์เอาต์สำหรับมือถือ ปุ่มควบคุมเพลงบนหน้าจอล็อก การขอสิทธิ์แจ้งเตือน และการเซ็นแอปสำหรับรีลีส"
+      },
+      "date": "2026-11",
+      "role": {
+        "en": "Android port (the original app is by the Liner team)",
+        "th": "ผู้พอร์ตไป Android (แอปต้นฉบับเป็นของทีม Liner)"
+      },
+      "techStack": ["TypeScript", "Capacitor", "Android"],
       "links": {
         "github": "",
         "demo": "",
