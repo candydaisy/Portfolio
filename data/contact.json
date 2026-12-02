@@ -4,15 +4,18 @@
     "th": "กฤษฎ์ติกุณ วงษ์นิล"
   },
   "telephone": "",
-  "email": "",
-  "dateOfBirth": "",
+  "email": "krittikun@gmail.com",
+  "dateOfBirth": "14/11/2008",
+
   "location": {
     "en": "Thailand",
     "th": "ประเทศไทย"
   },
   "socials": {
     "github": "https://github.com/candydaisy",
-    "linkedin": "",
-    "portfolio": ""
+    "discord": "https://discord.com/users/740177570829566012",
+    "facebook": "",
+    "instagram": "https://www.instagram.com/1._wongnin._kw/",
+    "portfolio": "https://krittikun-portfolio.vercel.app"
   }
 }

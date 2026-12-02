@@ -4,8 +4,18 @@ import { useEffect, useState } from "react";
 import AgeDisplay from "@/components/AgeDisplay";
 import { AsciiBanner, AsciiBox } from "@/components/Ascii";
 import { useLanguage } from "@/components/LanguageProvider";
+import { formatDate } from "@/lib/age";
 import type { Contact, Profile, Project } from "@/lib/types";
 import { t } from "@/lib/types";
+
+const SOCIAL_LABELS: Record<string, string> = {
+  github: "GitHub",
+  linkedin: "LinkedIn",
+  discord: "Discord",
+  facebook: "Facebook",
+  instagram: "Instagram",
+  portfolio: "Portfolio",
+};
 
 type PortfolioProps = {
   contact: Contact;
@@ -249,7 +259,7 @@ export default function Portfolio({ contact, projects, profile, banner }: Portfo
             )}
             {contact.dateOfBirth && (
               <>
-                <KeyValue label={t(ui.labels.dob, lang)}>{contact.dateOfBirth}</KeyValue>
+                <KeyValue label={t(ui.labels.dob, lang)}>{formatDate(contact.dateOfBirth, lang)}</KeyValue>
                 <KeyValue label={t(ui.labels.age, lang)}>
                   <AgeDisplay
                     dateOfBirth={contact.dateOfBirth}
@@ -260,26 +270,15 @@ export default function Portfolio({ contact, projects, profile, banner }: Portfo
               </>
             )}
             <KeyValue label={t(ui.labels.location, lang)}>{t(contact.location, lang)}</KeyValue>
-            {contact.socials.github && (
-              <KeyValue label="GitHub">
-                <a href={contact.socials.github} target="_blank" rel="noopener noreferrer">
-                  {contact.socials.github.replace(/^https?:\/\//, "")}
-                </a>
-              </KeyValue>
-            )}
-            {contact.socials.linkedin && (
-              <KeyValue label="LinkedIn">
-                <a href={contact.socials.linkedin} target="_blank" rel="noopener noreferrer">
-                  {contact.socials.linkedin.replace(/^https?:\/\//, "")}
-                </a>
-              </KeyValue>
-            )}
-            {contact.socials.portfolio && (
-              <KeyValue label="Portfolio">
-                <a href={contact.socials.portfolio} target="_blank" rel="noopener noreferrer">
-                  {contact.socials.portfolio.replace(/^https?:\/\//, "")}
-                </a>
-              </KeyValue>
+            {Object.entries(contact.socials).map(
+              ([key, url]) =>
+                url && (
+                  <KeyValue key={key} label={SOCIAL_LABELS[key] ?? key}>
+                    <a href={url} target="_blank" rel="noopener noreferrer">
+                      {url.replace(/^https?:\/\/(www\.)?/, "")}
+                    </a>
+                  </KeyValue>
+                ),
             )}
           </dl>
         </AsciiBox>
