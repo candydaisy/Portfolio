@@ -4,7 +4,6 @@ export const motion = {
   stagger: { tight: 0.03, base: 0.12, loose: 0.15 },
   distance: { sm: 20, md: 50, lg: 80 },
   start: { reveal: "top 85%", enter: "top 80%" },
-  pinLength: 2000,
   // CSS media queries for gsap.matchMedia()
   mq: {
     motion: "(prefers-reduced-motion: no-preference)",

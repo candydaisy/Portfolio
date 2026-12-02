@@ -250,21 +250,11 @@ a:hover {
   pointer-events: none;
 }
 
-/* desktop horizontal gallery; components/Projects.tsx adds .is-gallery only inside its desktop matchMedia branch */
+/* desktop pinned box; components/Projects.tsx adds .is-gallery only inside its desktop matchMedia branch */
 #projects.is-gallery > .box-body {
-  overflow-x: clip; /* keeps the off-screen track out of the page's scroll width */
-  /* clip-path doesn't shrink scroll width, but cuts at the drawn walls; -100vh leaves card tops/bottoms alone */
-  clip-path: inset(-100vh calc(0.5ch - 0.5px));
-}
-
-#projects.is-gallery .project-list {
-  display: flex;
-  align-items: start;
-}
-
-#projects.is-gallery .project {
-  flex: none;
-  width: min(34rem, 70vw);
+  /* fits the pinned box under the top bar; the list scrolls up inside it */
+  height: calc(100svh - 9rem);
+  overflow: clip;
 }
 
 /* ── ASCII box ───────────────────────────────────────────── */

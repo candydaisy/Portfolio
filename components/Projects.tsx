@@ -8,7 +8,7 @@ import { t } from "@/lib/types";
 import { gsap, ScrollTrigger, SCRUB } from "@/lib/gsap";
 import { motion } from "@/lib/tokens";
 
-// Owner: Projects subagent. Pinned ~2000px, scrub 1, staggered cards; horizontal on desktop.
+// Desktop: box pins below the top bar and the cards scroll up inside it; elsewhere a plain list with reveals.
 export default function Projects({ projects, profile }: { projects: Project[]; profile: Profile }) {
   const { lang } = useLanguage();
   const ui = profile.ui;
@@ -36,15 +36,17 @@ export default function Projects({ projects, profile }: { projects: Project[]; p
             stagger: motion.stagger.base,
             scrollTrigger: { trigger: section, start: motion.start.enter, once: true },
           });
-          // Pin below the sticky top bar while the track slides left by its overflow.
+          // Pin below the sticky top bar while the list slides up inside the fixed-height box body.
+          const body = list.parentElement!;
+          const shift = () => Math.max(0, list.offsetTop + list.offsetHeight - body.clientHeight);
           gsap.to(list, {
-            x: () => -(list.scrollWidth - list.clientWidth),
+            y: () => -shift(),
             ease: "none",
             scrollTrigger: {
               trigger: section,
               pin: true,
               start: () => `top ${topbar()}px`,
-              end: `+=${motion.pinLength}`,
+              end: () => `+=${shift()}`,
               scrub: SCRUB,
               invalidateOnRefresh: true,
             },
