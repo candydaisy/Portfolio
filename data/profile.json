@@ -1,11 +1,11 @@
 {
   "tagline": {
-    "en": "M.6 Digital Science student. I build games, developer tools and IoT systems.",
-    "th": "นักเรียน ม.6 แผนการเรียนวิทยาศาสตร์ดิจิทัล ชอบสร้างเกม เครื่องมือสำหรับนักพัฒนา และระบบ IoT"
+    "en": "M.6 Science–Digital and Technology student. I build games, developer tools, IoT systems, and once a Linux kernel fix.",
+    "th": "นักเรียน ม.6 แผนการเรียนวิทยาศาสตร์-ดิจิทัลและเทคโนโลยี ชอบสร้างเกม เครื่องมือสำหรับนักพัฒนา และระบบ IoT และเคยแก้บั๊กใน Linux kernel"
   },
   "about": {
-    "en": "I'm an M.6 student in the Digital Science program at Assumption College Rayong. I like building things people actually use: a visual novel about student mental health, a story editor so my non-programmer teammate could write dialogue, and a solver for fast-math puzzles. Since October 2026 I have been a paid IoT trainee at Nipon Kikai Engineering, alternating work weeks with school weeks, where I set up Raspberry Pi units that monitor CNC machines. A pneumatics camp at SMC Thailand changed how I see hardware, and I now enjoy working where software meets real machines.",
-    "th": "ฉันเป็นนักเรียน ม.6 แผนการเรียนวิทยาศาสตร์ดิจิทัล โรงเรียนอัสสัมชัญระยอง ชอบสร้างสิ่งที่คนใช้ได้จริง เช่น เกมวิชวลโนเวลเกี่ยวกับสุขภาพจิตของนักเรียน เครื่องมือเขียนเนื้อเรื่องที่ทำให้เพื่อนร่วมทีมที่ไม่ได้เขียนโปรแกรมเขียนบทสนทนาได้ และโปรแกรมแก้โจทย์คิดเลขเร็ว ตั้งแต่เดือนตุลาคม 2569 ฉันเป็นนักศึกษาฝึกงานแบบได้รับค่าตอบแทนในฝ่าย IoT ของบริษัท Nipon Kikai Engineering โดยสลับทำงานหนึ่งสัปดาห์กับเรียนหนึ่งสัปดาห์ และติดตั้ง Raspberry Pi สำหรับติดตามการทำงานของเครื่องจักร CNC ค่ายระบบนิวแมติกส์ของ SMC Thailand เปลี่ยนมุมมองของฉันต่องานฮาร์ดแวร์ และตอนนี้ฉันสนุกกับงานที่ซอฟต์แวร์ทำงานร่วมกับเครื่องจักรจริง"
+    "en": "I'm an M.6 student in the Science–Digital and Technology program at Assumption College Rayong. I like building things people actually use, and finding out why things break: a visual novel about student mental health, a story editor so my non-programmer teammate could write dialogue, and a solver for fast-math puzzles. When my laptop's GPU stopped working on Linux, I traced the cause to its ACPI firmware tables and wrote a kernel patch that the ACPI maintainer accepted for Linux 7.4. Since October 2026 I have been a paid IoT trainee at Nippon Kikai Engineering, alternating work weeks with school weeks, where I set up Raspberry Pi units that monitor CNC machines and built their dashboard. A pneumatics camp at SMC Thailand changed how I see hardware, and I now enjoy working where software meets real machines.",
+    "th": "ฉันเป็นนักเรียน ม.6 แผนการเรียนวิทยาศาสตร์-ดิจิทัลและเทคโนโลยี โรงเรียนอัสสัมชัญระยอง ชอบสร้างสิ่งที่คนใช้ได้จริง และชอบหาคำตอบว่าทำไมสิ่งต่าง ๆ ถึงพัง เช่น เกมวิชวลโนเวลเกี่ยวกับสุขภาพจิตของนักเรียน เครื่องมือเขียนเนื้อเรื่องที่ทำให้เพื่อนร่วมทีมที่ไม่ได้เขียนโปรแกรมเขียนบทสนทนาได้ และโปรแกรมแก้โจทย์คิดเลขเร็ว เมื่อการ์ดจอของโน้ตบุ๊กใช้งานบน Linux ไม่ได้ ฉันไล่หาสาเหตุจนพบปัญหาในตาราง ACPI ของเฟิร์มแวร์ และเขียน patch ที่ผู้ดูแลระบบย่อย ACPI รับเข้า Linux 7.4 ตั้งแต่เดือนตุลาคม 2569 ฉันเป็นนักศึกษาฝึกงานแบบได้รับค่าตอบแทนในฝ่าย IoT ของบริษัท Nippon Kikai Engineering โดยสลับทำงานหนึ่งสัปดาห์กับเรียนหนึ่งสัปดาห์ ติดตั้ง Raspberry Pi สำหรับติดตามการทำงานของเครื่องจักร CNC และสร้างแดชบอร์ดของระบบ ค่ายระบบนิวแมติกส์ของ SMC Thailand เปลี่ยนมุมมองของฉันต่องานฮาร์ดแวร์ และตอนนี้ฉันสนุกกับงานที่ซอฟต์แวร์ทำงานร่วมกับเครื่องจักรจริง"
   },
   "education": [
     {
@@ -14,17 +14,17 @@
         "th": "โรงเรียนอัสสัมชัญระยอง"
       },
       "program": {
-        "en": "Digital Science program",
-        "th": "แผนการเรียนวิทยาศาสตร์ดิจิทัล"
+        "en": "Science–Digital and Technology program",
+        "th": "แผนการเรียนวิทยาศาสตร์-ดิจิทัลและเทคโนโลยี"
       },
       "years": {
         "en": "Grade 10–12 (currently Grade 12)",
         "th": "ม.4–ม.6 (ปัจจุบัน ม.6)"
       },
-      "gpa": "",
+      "gpa": "3.77",
       "highlights": {
-        "en": "",
-        "th": ""
+        "en": "GPAX 3.77 over 81.5 credits (Mathematics 3.92, Science & Technology 3.92, Foreign Languages 3.75). CU-TEP 90/120. Student council committee member, academic year 2568. Represented my study program at the school's new-student Open House (2025).",
+        "th": "เกรดเฉลี่ยสะสม 3.77 จาก 81.5 หน่วยกิต (คณิตศาสตร์ 3.92 วิทยาศาสตร์และเทคโนโลยี 3.92 ภาษาต่างประเทศ 3.75) คะแนน CU-TEP 90/120 กรรมการปฏิบัติงานสภานักเรียน ปีการศึกษา 2568 และเป็นตัวแทนแผนการเรียนนำเสนอหลักสูตรในงาน Open House นักเรียนใหม่ (2568)"
       }
     }
   ],
@@ -39,7 +39,10 @@
         "GDScript",
         "JavaScript",
         "HTML",
-        "Swift / SwiftUI"
+        "Swift / SwiftUI",
+        "C",
+        "Java",
+        "TypeScript"
       ]
     },
     {
@@ -49,10 +52,25 @@
       },
       "items": [
         "Godot 4",
+        "Next.js",
         "Flask",
+        "Fabric (Minecraft modding)",
+        "Capacitor (Android)",
         "Vercel",
-        "Raspberry Pi 4B",
+        "SwiftUI / SceneKit / CoreMotion",
         "ElevenLabs API"
+      ]
+    },
+    {
+      "group": {
+        "en": "Systems & networking",
+        "th": "ระบบและเครือข่าย"
+      },
+      "items": [
+        "Linux (Manjaro, Raspberry Pi OS imaging)",
+        "Linux kernel debugging (ACPI, DMI quirks)",
+        "Kernel patch workflow (mailing list)",
+        "Network troubleshooting (LAN, switches, Wi-Fi signal testing)"
       ]
     },
     {
@@ -61,6 +79,7 @@
         "th": "ฮาร์ดแวร์"
       },
       "items": [
+        "Raspberry Pi 4B / CM4",
         "Pneumatic control systems (SMC camp)",
         "Soldering"
       ]
@@ -77,12 +96,35 @@
       ]
     }
   ],
-  "awards": [],
+  "awards": [
+    {
+      "title": {
+        "en": "Gold Medal, TESET (Thailand English Skills Evaluation Test)",
+        "th": "เหรียญทอง การแข่งขัน TESET (Thailand English Skills Evaluation Test)"
+      },
+      "year": "2025",
+      "detail": {
+        "en": "English skills contest run by Thammasat University (Thailand Academic Contest). Individual entry.",
+        "th": "การแข่งขันทดสอบทักษะภาษาอังกฤษ จัดโดยมหาวิทยาลัยธรรมศาสตร์ (Thailand Academic Contest) ประเภทบุคคล"
+      }
+    },
+    {
+      "title": {
+        "en": "Bronze Medal, English, National Academic Skills Competition (สวช.)",
+        "th": "เหรียญทองแดง วิชาภาษาอังกฤษ การแข่งขันสอบวัดทักษะวิชาการระดับชาติ (สวช.)"
+      },
+      "year": "2025",
+      "detail": {
+        "en": "National final round (รอบสุดยอดอัจฉริยภาพระดับประเทศ), 2568, organized by the Office of National Academic Test Program (NAT). Individual entry.",
+        "th": "รอบสุดยอดอัจฉริยภาพระดับประเทศ ประจำปี พ.ศ. 2568 จัดโดยสำนักงานโครงการสอบวัดทักษะวิชาการระดับชาติ ประเภทบุคคล"
+      }
+    }
+  ],
   "extracurriculars": [
     {
       "name": {
-        "en": "IoT traineeship, Nipon Kikai Engineering Co. (NKE)",
-        "th": "ฝึกงานฝ่าย IoT บริษัท Nipon Kikai Engineering (NKE)"
+        "en": "IoT traineeship, Nippon Kikai Engineering Co. (NKE)",
+        "th": "ฝึกงานฝ่าย IoT บริษัท Nippon Kikai Engineering (NKE)"
       },
       "role": {
         "en": "Paid trainee, IoT section",
@@ -90,8 +132,23 @@
       },
       "years": "2026 — present",
       "detail": {
-        "en": "Started 5 October 2026. I alternate one full-time week at NKE with one week at school. Supervised by the head of the IoT section and the owner/manager. Work includes SentinelX, an HR AI, and reworking a customer website.",
-        "th": "เริ่มงานวันที่ 5 ตุลาคม 2569 สลับทำงานเต็มเวลาที่ NKE หนึ่งสัปดาห์กับเรียนที่โรงเรียนหนึ่งสัปดาห์ อยู่ภายใต้การดูแลของหัวหน้าฝ่าย IoT และเจ้าของ/ผู้จัดการบริษัท งานที่ทำ ได้แก่ SentinelX ระบบ AI ด้าน HR และการปรับปรุงเว็บไซต์ของลูกค้า"
+        "en": "Started 5 October 2026. I alternate one full-time week at NKE with one week at school. Supervised by the head of the IoT section and the owner/manager. Work includes SentinelX (CNC monitoring boxes and their dashboard), an HR AI, and reworking a customer website.",
+        "th": "เริ่มงานวันที่ 5 ตุลาคม 2569 สลับทำงานเต็มเวลาที่ NKE หนึ่งสัปดาห์กับเรียนที่โรงเรียนหนึ่งสัปดาห์ อยู่ภายใต้การดูแลของหัวหน้าฝ่าย IoT และเจ้าของ/ผู้จัดการบริษัท งานที่ทำ ได้แก่ SentinelX (กล่องติดตามเครื่อง CNC และแดชบอร์ด) ระบบ AI ด้าน HR และการปรับปรุงเว็บไซต์ของลูกค้า"
+      }
+    },
+    {
+      "name": {
+        "en": "Metalex 2026 exhibitor (NKE booth, BITEC)",
+        "th": "ผู้จัดแสดงในงาน Metalex 2026 (บูธ NKE ไบเทค)"
+      },
+      "role": {
+        "en": "Exhibitor",
+        "th": "ผู้จัดแสดง"
+      },
+      "years": "2026",
+      "detail": {
+        "en": "17–19 November 2026. Ran live SentinelX demos and set up the dashboard on three sentinel boxes connected to NKE's servers, and troubleshot a box that couldn't connect through the venue's switches and routers.",
+        "th": "17–19 พฤศจิกายน 2569 สาธิต SentinelX แบบสด และตั้งค่าแดชบอร์ดบนกล่อง sentinel 3 กล่องที่เชื่อมกับเซิร์ฟเวอร์ของ NKE รวมถึงแก้ปัญหากล่องที่เชื่อมต่อผ่านสวิตช์และเราเตอร์ของสถานที่จัดงานไม่ได้"
       }
     },
     {
@@ -120,8 +177,8 @@
       },
       "years": "",
       "detail": {
-        "en": "SMC Thailand, Delta Electronics, and EEC Automation Park (Burapha University).",
-        "th": "อบรมและดูงานกับ SMC Thailand, Delta Electronics และ EEC Automation Park มหาวิทยาลัยบูรพา"
+        "en": "SMC Thailand and EEC Automation Park (Burapha University).",
+        "th": "อบรมและดูงานกับ SMC Thailand และ EEC Automation Park มหาวิทยาลัยบูรพา"
       }
     },
     {
@@ -141,17 +198,32 @@
     },
     {
       "name": {
-        "en": "Hackathon in Chiang Mai",
-        "th": "แฮกกาธอนที่เชียงใหม่"
+        "en": "Student council, Assumption College Rayong",
+        "th": "สภานักเรียน โรงเรียนอัสสัมชัญระยอง"
       },
       "role": {
-        "en": "Team member (GyroLingo)",
-        "th": "สมาชิกทีม (GyroLingo)"
+        "en": "Committee member",
+        "th": "กรรมการปฏิบัติงานสภานักเรียน"
       },
-      "years": "2026",
+      "years": "2025–2026",
       "detail": {
-        "en": "Built GyroLingo, a tilt-controlled iOS vocabulary game, with my team.",
-        "th": "พัฒนา GyroLingo เกมฝึกคำศัพท์บน iOS ที่ควบคุมด้วยการเอียงโทรศัพท์ ร่วมกับทีม"
+        "en": "Elected for academic year 2568.",
+        "th": "ได้รับเลือกตั้ง ปีการศึกษา 2568"
+      }
+    },
+    {
+      "name": {
+        "en": "New-student Open House, Assumption College Rayong",
+        "th": "งาน Open House นักเรียนใหม่ โรงเรียนอัสสัมชัญระยอง"
+      },
+      "role": {
+        "en": "Program representative",
+        "th": "ตัวแทนแผนการเรียน"
+      },
+      "years": "2025",
+      "detail": {
+        "en": "Presented the Science–Digital and Technology program's curriculum to parents and prospective students.",
+        "th": "นำเสนอหลักสูตรของแผนการเรียนวิทยาศาสตร์-ดิจิทัลและเทคโนโลยีต่อผู้ปกครองและนักเรียนที่สนใจ"
       }
     },
     {
@@ -160,13 +232,13 @@
         "th": "Young iOS Developer Program"
       },
       "role": {
-        "en": "Participant",
-        "th": "ผู้เข้าร่วม"
+        "en": "Participant; team member (GyroLingo)",
+        "th": "ผู้เข้าร่วม และสมาชิกทีม (GyroLingo)"
       },
-      "years": "",
+      "years": "2026",
       "detail": {
-        "en": "",
-        "th": ""
+        "en": "Run by Swift Coding Club TH with Chi Chang; my school selected me to attend. It began with an iOS training camp at Green Lake Resort, Chiang Mai (25–26 July 2026), followed by a hackathon (31 Oct – 1 Nov 2026) where my team of five built GyroLingo. We didn't place, but it was my first finished app.",
+        "th": "จัดโดย Swift Coding Club TH ร่วมกับบริษัท Chi Chang โดยโรงเรียนส่งฉันเข้าร่วม เริ่มจากค่ายอบรมพัฒนาแอป iOS ที่ Green Lake Resort เชียงใหม่ (25–26 กรกฎาคม 2569) ตามด้วยแฮกกาธอน (31 ต.ค. – 1 พ.ย. 2569) ที่ทีม 5 คนของฉันพัฒนา GyroLingo ทีมไม่ได้รับรางวัล แต่เป็นแอปแรกที่ฉันทำจนเสร็จ"
       }
     },
     {
