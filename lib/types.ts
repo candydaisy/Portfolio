@@ -11,11 +11,8 @@ export type Contact = {
   email: string;
   dateOfBirth: string;
   location: LocalizedString;
-  socials: {
-    github: string;
-    linkedin: string;
-    portfolio: string;
-  };
+  // Shown in JSON order; labels live in SOCIAL_LABELS in Portfolio.tsx.
+  socials: Record<string, string>;
 };
 
 export type Project = {
