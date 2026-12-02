@@ -29,7 +29,11 @@ export default function AgeDisplay({
 
   return (
     <span>
-      <span className="accent">{age === null ? "—" : age}</span>{" "}
+      {/* Contact.tsx counts this visible number up from 0; screen readers get the real age instead. */}
+      <span className="accent" aria-hidden="true">
+        {age === null ? "—" : age}
+      </span>
+      <span className="sr-only">{age === null ? "—" : age}</span>{" "}
       {t(yearsLabel, lang)}
     </span>
   );

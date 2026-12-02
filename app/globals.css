@@ -252,7 +252,9 @@ a:hover {
 
 /* desktop horizontal gallery; components/Projects.tsx adds .is-gallery only inside its desktop matchMedia branch */
 #projects.is-gallery > .box-body {
-  overflow-x: clip;
+  overflow-x: clip; /* keeps the off-screen track out of the page's scroll width */
+  /* clip-path doesn't shrink scroll width, but cuts at the drawn walls; -100vh leaves card tops/bottoms alone */
+  clip-path: inset(-100vh calc(0.5ch - 0.5px));
 }
 
 #projects.is-gallery .project-list {

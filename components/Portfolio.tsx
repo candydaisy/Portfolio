@@ -7,6 +7,7 @@ import Contact from "@/components/Contact";
 import Hero from "@/components/Hero";
 import { useLanguage } from "@/components/LanguageProvider";
 import Projects from "@/components/Projects";
+import ScrollProgress from "@/components/ScrollProgress";
 import Skills from "@/components/Skills";
 import type { Contact as ContactData, Profile, Project } from "@/lib/types";
 import { t } from "@/lib/types";
@@ -43,6 +44,7 @@ export default function Portfolio({ contact, projects, profile, banner }: Portfo
 
   return (
     <div className="portfolio">
+      <ScrollProgress />
       <header className="topbar">
         <a href="#top" className="brand-mark">
           <span className="prompt" aria-hidden="true">
