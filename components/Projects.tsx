@@ -1,17 +1,72 @@
 "use client";
 
+import { useLayoutEffect, useRef } from "react";
 import { AsciiBox } from "@/components/Ascii";
 import { useLanguage } from "@/components/LanguageProvider";
 import type { Profile, Project } from "@/lib/types";
 import { t } from "@/lib/types";
+import { gsap, ScrollTrigger, SCRUB } from "@/lib/gsap";
+import { motion } from "@/lib/tokens";
 
 // Owner: Projects subagent. Pinned ~2000px, scrub 1, staggered cards; horizontal on desktop.
 export default function Projects({ projects, profile }: { projects: Project[]; profile: Profile }) {
   const { lang } = useLanguage();
   const ui = profile.ui;
+  const listRef = useRef<HTMLDivElement>(null);
+
+  useLayoutEffect(() => {
+    const list = listRef.current;
+    // AsciiBox takes no ref, so reach the section through the list.
+    const section = list?.closest<HTMLElement>("#projects");
+    if (!list || !section) return;
+    const cards = gsap.utils.toArray<HTMLElement>(".project", list);
+    const mm = gsap.matchMedia(section);
+
+    mm.add(
+      { motion: motion.mq.motion, desktop: motion.mq.desktop },
+      ({ conditions }) => {
+        if (!conditions?.motion) return; // reduced motion: plain vertical list
+        const topbar = () => document.querySelector<HTMLElement>(".topbar")?.offsetHeight ?? 0;
+
+        if (conditions.desktop) {
+          section.classList.add("is-gallery");
+          gsap.from(cards, {
+            y: motion.distance.lg,
+            opacity: 0,
+            stagger: motion.stagger.base,
+            scrollTrigger: { trigger: section, start: motion.start.enter, once: true },
+          });
+          // Pin below the sticky top bar while the track slides left by its overflow.
+          gsap.to(list, {
+            x: () => -(list.scrollWidth - list.clientWidth),
+            ease: "none",
+            scrollTrigger: {
+              trigger: section,
+              pin: true,
+              start: () => `top ${topbar()}px`,
+              end: `+=${motion.pinLength}`,
+              scrub: SCRUB,
+              invalidateOnRefresh: true,
+            },
+          });
+          return () => section.classList.remove("is-gallery");
+        }
+
+        // Smaller screens: no pin (a pinned column taller than the screen hides cards).
+        gsap.set(cards, { y: motion.distance.md, opacity: 0 });
+        ScrollTrigger.batch(cards, {
+          start: motion.start.reveal,
+          once: true,
+          onEnter: (batch) => gsap.to(batch, { y: 0, opacity: 1, stagger: motion.stagger.loose }),
+        });
+      },
+    );
+    return () => mm.revert();
+  }, []);
+
   return (
     <AsciiBox id="projects" title={t(ui.sections.projects, lang).toUpperCase()}>
-      <div className="project-list">
+      <div className="project-list" ref={listRef}>
         {projects.map((project) => {
           const categoryLabel =
             ui.categories[project.category] ??
